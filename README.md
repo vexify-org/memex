@@ -11,7 +11,7 @@ process) costs zero copies.
 ## Install
 
 ```sh
-npm install @vexify/memex
+npm install vmemex
 ```
 
 The npm package currently ships a linux-x64 binary. From source:
@@ -25,7 +25,7 @@ npm run build   # requires a Rust toolchain
 Six lowercase words. All of them are function calls.
 
 ```js
-const { open } = require('@vexify/memex');
+const { open } = require('vmemex');
 
 const m = open();                       // in-process pool
 const s = open('/tmp/space.mem', 64e6); // shared memory, visible to other processes

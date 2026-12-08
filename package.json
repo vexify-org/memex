@@ -1,5 +1,5 @@
 {
-  "name": "@vexify/memex",
+  "name": "vmemex",
   "version": "0.1.0",
   "description": "Zero-copy memory exchange between JavaScript and Rust, and across processes via mmap",
   "main": "index.js",
