@@ -1,5 +1,5 @@
 {
-  "name": "memex",
+  "name": "@vexify/memex",
   "version": "0.1.0",
   "description": "Zero-copy memory exchange between JavaScript and Rust, and across processes via mmap",
   "main": "index.js",
@@ -25,6 +25,14 @@
     "columnar"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vexify-org/memex.git"
+  },
+  "homepage": "https://github.com/vexify-org/memex",
+  "bugs": {
+    "url": "https://github.com/vexify-org/memex/issues"
+  },
   "engines": {
     "node": ">=18"
   }
